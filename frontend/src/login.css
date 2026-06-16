@@ -1,0 +1,96 @@
+/* ======================================
+   LOGIN PAGE
+====================================== */
+.login-page {
+    min-height: 100vh;
+    background: #fdf6f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+}
+
+.login-card {
+    background: #fff;
+    border: 1px solid #f0c0c0;
+    border-radius: 16px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 24px rgba(224, 160, 160, 0.15);
+}
+
+.login-card h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #c08080;
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.login-subtitle {
+    font-size: 0.9rem;
+    color: #aaa;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.login-field label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #555;
+}
+
+.login-field input {
+    padding: 11px 14px;
+    border: 1px solid #f0c0c0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #333;
+    background: #fff5f5;
+    transition: border-color 0.2s, background 0.2s;
+    box-sizing: border-box;
+}
+
+.login-field input:focus {
+    outline: none;
+    border-color: #e0a0a0;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(224, 160, 160, 0.15);
+}
+
+.login-btn {
+    margin-top: 8px;
+    padding: 12px;
+    background: #e0a0a0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    width: 100%;
+}
+
+.login-btn:hover {
+    background: #c08080;
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}

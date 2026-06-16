@@ -1,0 +1,101 @@
+.new-employee-container {
+    padding: 20px 30px;
+}
+
+.new-employee-container h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.new-employee-form {
+    background: #fff;
+    border: 1px solid #f0e0e0;
+    border-radius: 10px;
+    padding: 24px 30px;
+    max-width: 500px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 14px 20px;
+}
+
+.new-employee-form label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #444;
+    white-space: nowrap;
+}
+
+.new-employee-form input,
+.new-employee-form select {
+    padding: 9px 12px;
+    border: 1px solid #f0c0c0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    color: #333;
+    background: #fff5f5;
+    box-sizing: border-box;
+    width: 100%;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.new-employee-form input:focus,
+.new-employee-form select:focus {
+    outline: none;
+    border-color: #e0a0a0;
+    background: #fff;
+}
+
+.new-employee-form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+    padding: 10px 28px;
+    background: #e0a0a0;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 6px;
+}
+
+.new-employee-form button:hover {
+    background: #c08080;
+}
+
+.new-employee-form button:active {
+    transform: scale(0.97);
+}
+
+.new-employee-form button:disabled {
+    background: #e8c8c8;
+    cursor: not-allowed;
+}
+
+.msg-success {
+    padding: 10px 14px;
+    background: #e6f4ea;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    max-width: 500px;
+}
+
+.msg-error {
+    padding: 10px 14px;
+    background: #fde8e8;
+    color: #c08080;
+    border: 1px solid #f0c0c0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    max-width: 500px;
+}
